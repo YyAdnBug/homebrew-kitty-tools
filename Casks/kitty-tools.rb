@@ -23,8 +23,14 @@ cask "kitty-tools" do
 
   uninstall quit: "com.yy.kitty-tools.native"
 
+  # Keeps ~/Library/Application Support/com.yy.kitty-tools.native on purpose:
+  # clipboard history, notes and backups live there.
   zap trash: [
+    "~/Library/Application Scripts/com.yy.kitty-tools.native.finder",
     "~/Library/Caches/com.yy.kitty-tools.native",
+    "~/Library/Containers/com.yy.kitty-tools.native.finder",
+    "~/Library/HTTPStorages/com.yy.kitty-tools.native",
+    "~/Library/HTTPStorages/com.yy.kitty-tools.native.binarycookies",
     "~/Library/Preferences/com.yy.kitty-tools.native.plist",
     "~/Library/Saved Application State/com.yy.kitty-tools.native.savedState",
   ]
